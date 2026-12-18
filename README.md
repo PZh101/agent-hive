@@ -26,6 +26,28 @@ npm run typecheck:server  # 后端 TypeScript 检查
 
 构建后也可只运行后端即可访问生产版 UI：先 `npm run build`，再 `npm run server`，访问 `http://127.0.0.1:8787/`。
 
+## 界面截图
+
+以下截图取自真实端到端测试（真实 Claude Code 引擎流式执行 + SQLite 持久化）。
+
+### 多智能体工作台
+
+| 新建助手与 Harness 配置 | A 窗口：任务与最终汇总 |
+| --- | --- |
+| ![新建助手与 Harness 配置](docs/screenshots/workbench-assistant-config.png) | ![A 窗口任务与最终汇总](docs/screenshots/workbench-window-a.png) |
+
+| B 窗口：`@a/@b/@c` 并行协作详情 | B 窗口：用户 `@子智能体` 直连追问 |
+| --- | --- |
+| ![B 窗口子智能体协作](docs/screenshots/workbench-window-b.png) | ![B 窗口 @子智能体直连](docs/screenshots/workbench-direct-mention.png) |
+
+| Markdown / Mermaid 图表渲染 |
+| --- |
+| ![Markdown 与 Mermaid 渲染](docs/screenshots/workbench-markdown-mermaid.png) |
+
+### 事件流转演示页
+
+![事件流转演示](docs/screenshots/demo-event-flow.png)
+
 ## 多智能体工作台
 
 ### 架构与目录
