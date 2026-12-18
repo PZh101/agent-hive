@@ -1,0 +1,5 @@
+month,tasks_completed,avg_latency_ms,engine
+2026-09,42,1830,claude-code
+2026-10,68,1610,claude-code
+2026-11,95,1420,claude-code
+2026-12,113,1180,claude-code

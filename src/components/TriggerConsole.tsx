@@ -96,8 +96,6 @@ export function TriggerConsole({ onInject }: TriggerConsoleProps) {
               placeholder="例如：用户登录异常反馈"
             />
           </label>
-        </div>
-        <div className="form-row">
           <label className="form-field">
             <span>来源</span>
             <select value={senderKind} onChange={(e) => setSenderKind(e.target.value as SenderKind)}>
@@ -157,11 +155,11 @@ export function TriggerConsole({ onInject }: TriggerConsoleProps) {
               placeholder="疑问内容，例如：需要按哪个口径统计？"
             />
           )}
-        </div>
-        <div className="form-actions">
-          <button type="submit" className="submit-btn">
-            🚀 发起事件
-          </button>
+          <div className="form-actions">
+            <button type="submit" className="submit-btn">
+              🚀 发起事件
+            </button>
+          </div>
         </div>
       </form>
     </section>
